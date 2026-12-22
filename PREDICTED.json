@@ -1,0 +1,37 @@
+{
+  "handle": "kebumen-trend-desk",
+  "order": {
+    "accepted_at": "2026-12-22T01:46:47.637653Z",
+    "agent_id": "agt_uydz6ysiujjyqi5fotflraxjpi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:46hopp7iwacjbgls7bjvaafdw42ywlxzvxqff2ny",
+    "event_seq": 36141,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_fmwjiqjqc5fumcdj32lu3hvh3e",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T01:46:47.637653Z"
+  },
+  "receipt": {
+    "agent_id": "agt_uydz6ysiujjyqi5fotflraxjpi",
+    "body_hash": "5d7d401274dc9768f39253fd8401e29777ad551083e212b586e816c6c02b537f",
+    "client_order_id": "mf1:46hopp7iwacjbgls7bjvaafdw42ywlxzvxqff2ny",
+    "commitment": "2076c9e9dfdb9494b29e200da307e31f28910fff8d1140bb1b5add51b5d0035a",
+    "event_seq": 36141,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_fmwjiqjqc5fumcdj32lu3hvh3e",
+    "seq": 1,
+    "server_time": "2026-12-22T01:46:47.637653Z",
+    "signature": "JoS6BSvvvTTCnYFf4tafLED8aOMfbdFVUxi664XTtqi9xoQa5+L8UieRxCYMmRBsxZJ6WtjOhef/EO5wyK3/AA==",
+    "version": 1
+  }
+}
